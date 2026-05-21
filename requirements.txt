@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-huggingface
+langchain-groq
+transformers
+torch
+gradio
+python-dotenv
